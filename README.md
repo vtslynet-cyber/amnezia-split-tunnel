@@ -26,6 +26,7 @@
 
 
 ## 📂 Сервисы, которые идут через VPN  
+- 🚀 Telegram
 - 📹 YouTube  
 - 🎶 TikTok  
 - 📸 Instagram  
